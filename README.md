@@ -74,9 +74,9 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 - **My best program here:** [link to the file](https://github.com/tbalbuena-rgb/foop-portfolio/tree/main/03-Methods-and-Arrays/Hands-On%20Activity)
 
 ### Topic 4: Classes and Objects
-- **What I learned in this topic:** ...
-- **What was hard, and what helped:** The activity I found it hard
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **What I learned in this topic was defining fields (attributes/state) and methods (actions/behavior) to describe a concept or real-world thing.:** ...
+- **What was hard for me was putting fields, constructors, or methods inside the wrong {} block—or mixing up the blueprint class and the class containing main—causes compiler errors. What helped is that I get to fix the constructors, fields or methods in the right {} which helps me understand the problem:** The activity I found a bit hard was "School Coop Item" but I finally understand how to do this activity.
+- **My best program here:** [link to the file](https://github.com/tbalbuena-rgb/foop-portfolio/blob/main/04-Classes-and-Objects/School%20Coop%20Item/CoopItem.java)
 
 ### Topic 5: Inheritance
 - **What I learned:** ...
