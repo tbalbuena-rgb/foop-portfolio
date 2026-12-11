@@ -47,10 +47,10 @@ Before this strand, I thought programming was will be hard, and difficult to und
 Now, programming for me is a practical tool for problem solving, and it requires us to understand more about the rules and codes if we can get better of it.
 
 ### The program I'm proudest of
-1 program that I'm proudest of is 
+1 program that I'm proudest of is the "Report Card Checker" from the Topic 2 Control structures proper because I got to learn how to declare the variables like grade, the name and how to put their grades when I run the program.
 
 ### The program that almost made me give up
-...
+The program that almost made me give up is the "Saving goals" from the Topic 2 of looping statements because sometimes I don't know what code should I used to get the total savings or what to print on the output, but the moment I checked it again I almost understand how.
 
 ---
 
