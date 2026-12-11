@@ -60,18 +60,18 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 
 ### Topic 1: Java Basics
 - **What I learned in this topic is how to use the system.out.printLn, and how to start my program by learning some basic Java coding from our lecture notes:** 
-- **What was hard for me was making mis-clicks that caused errors in my program, and sometimes missing a semicolon or using the wrong bracket. What helped was quickly scanning my code to spot and fix those errors, which helps me learn from my mistakes and catch them faster next time:** (name the exact activity)
+- **What was hard for me was making mis-clicks that caused errors in my program, and sometimes missing a semicolon or using the wrong bracket. What helped me is that I quickly scan my code to spot any errors to fix them and run them again, which helps me learn from my mistakes and catch them faster next time:** The vpl activity I find it hard is the "Samal Day Trip Budget."
 - **My best program here:** [Link to the file](https://github.com/tbalbuena-rgb/foop-portfolio/tree/main/01-Java%20Basics/User%20Input)
 
 ### Topic 2: Control Structures
 - **What I learned in this topic is how to do the scaffold expression, and understanding about if-else, if else if, and the switch helps me understand making decision and control the flow of the program:** ...
-- **What was hard for me is that I forgot some variables to declare and I keep making errors on my for loop. What helped for me is that I recheck the instructions to figure out what variables do I miss, and I make sure that the body of the loop in a curly bracket:** (name the exact activity)
+- **What was hard for me is that I forgot some variables to declare and I keep making errors on my for loop. What helped me is that I re-check the instructions to figure out what variables do I miss, and I make sure that the body of the loop in a curly bracket:** The vpl activity I find it hard was the "P.E workout center."
 - **My best program here:** [link to the file](https://github.com/tbalbuena-rgb/foop-portfolio/tree/main/02-Control-Structures/Library%20Fine%20Checker)
 
 ### Topic 3: Methods and Arrays
-- **What I learned in this topic:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **What I learned in this topic is how to reuse the code using the methods.:** ...
+- **What was hard for me was sometimes forgetting to include a return statement in my methods. What helped was checking the method's return type first and making sure every branch returned a value. :** The activity I found it hard was the "Grade Classification."
+- **My best program here:** [link to the file](https://github.com/tbalbuena-rgb/foop-portfolio/tree/main/03-Methods-and-Arrays/Hands-On%20Activity)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** ...
