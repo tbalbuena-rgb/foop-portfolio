@@ -59,8 +59,8 @@ The program that almost made me give up is the "Saving goals" from the Topic 2 o
 Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
 
 ### Topic 1: Java Basics
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned in this topic is how to use the system.out.printLn, and how to start my program by learning some basic Java coding from our lecture notes:** ...
+- **What was hard for me was making mis-clicks that caused errors in my program, and sometimes missing a semicolon or using the wrong bracket. What helped was quickly scanning my code to spot and fix those errors, which helps me learn from my mistakes and catch them faster next time.:** (name the exact activity)
 - **My best program here:** [User Input](https://github.com/tbalbuena-rgb/foop-portfolio/tree/main/01-Java%20Basics/User%20Input)
 
 ### Topic 2: Control Structures
