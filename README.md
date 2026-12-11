@@ -47,7 +47,7 @@ Before this strand, I thought programming was will be hard, and difficult to und
 Now, programming for me is a practical tool for problem solving, and it requires us to understand more about the rules and codes if we can get better of it.
 
 ### The program I'm proudest of
-...
+1 program that I'm proudest of is 
 
 ### The program that almost made me give up
 ...
