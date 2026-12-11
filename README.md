@@ -75,23 +75,22 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 
 ### Topic 4: Classes and Objects
 - **What I learned in this topic was defining fields (attributes/state) and methods (actions/behavior) to describe a concept or real-world thing.:** ...
-- **What was hard for me was putting fields, constructors, or methods inside the wrong {} block—or mixing up the blueprint class and the class containing main—causes compiler errors. What helped is that I get to fix the constructors, fields or methods in the right {} which helps me understand the problem:** The activity I found a bit hard was "School Coop Item" but I finally understand how to do this activity.
+- **What was hard for me was putting fields, constructors, or methods inside the wrong {} block—or mixing up the blueprint class and the class containing main—causes compiler errors. What helped is that I get to fix the constructors, fields or methods in the right {} which helps me understand the problem:** The vpl activity I found a bit hard was "School Coop Item" but I finally understand how to do this activity.
 - **My best program here:** [link to the file](https://github.com/tbalbuena-rgb/foop-portfolio/blob/main/04-Classes-and-Objects/School%20Coop%20Item/CoopItem.java)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](05-Inheritance)
+- **What I learned in this topic was that a parent class defines common fields and methods for related types, while a subclass extends the superclass so I can reuse code:** ...
+- **What was hard for me is that sometimes I forgot what code to write for the parent class and child class. What helped me was rechecking the instructions to figure out which fields, constructors, and methods belong in each class:** The vpl activity I found a bit hard was "School Coop Item (Inheritance)" but I still get to understand and learn a bit more.
+- **My best program here:** [link to the file](https://github.com/tbalbuena-rgb/foop-portfolio/tree/main/05-Inheritance/School%20Coop%20Item%20(Inheritance))
 
 ---
 
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-...
+For me I would say yes, Pre-CS help me choose my college course because I want to explore and learn more about programming or any computer related lessons, the moment I learn about Database and program logic and FOOP I get to learn each of the lessons despite how complex it is.
 
 > There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-...
+My advice for an incoming Grade 11 Pre-CS learner is that if you have a hard time making your program or figuring out what code to write, read the instructions carefully and review or study the lessons and learn when to use each concept so you get it right.
