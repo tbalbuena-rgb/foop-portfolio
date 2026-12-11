@@ -3,6 +3,7 @@
 # [Your Full Name]: FOOP Portfolio
 Theodore Benedict D. Balbuena
 
+Grade 12 Pre-CS learner who likes to learn more about programming in Java.
 > One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
 
 **School:** Ateneo de Davao University Senior High School
@@ -13,7 +14,8 @@ Theodore Benedict D. Balbuena
 
 ## About Me
 
-Hi! I'm **[your first name]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm Thobe, I'm a Grade 12 student from Ateneo De Davao University. What I hope to take in college is I.T or Computer science.
+**[your first name]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
 
 ---
 
@@ -41,8 +43,8 @@ Hi! I'm **[your first name]**. In two or three sentences, tell the reader who yo
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
-Now, programming for me is ...
+Before this strand, I thought programming was will be hard, and difficult to understand...
+Now, programming for me is a practical tool for problem solving, and it requires us to understand more about the rules and codes if we can get better of it.
 
 ### The program I'm proudest of
 ...
