@@ -74,8 +74,8 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 - **My best program here:** [link to the file](https://github.com/tbalbuena-rgb/foop-portfolio/tree/main/03-Methods-and-Arrays/Hands-On%20Activity)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned in this topic:** ...
+- **What was hard, and what helped:** The activity I found it hard
 - **My best program here:** [link to the file](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
