@@ -61,7 +61,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](01-Java-Basics)
+- **My best program here:** [link to the file](BMI (Easy))
 
 ### Topic 2: Control Structures
 - **What I learned:** ...
