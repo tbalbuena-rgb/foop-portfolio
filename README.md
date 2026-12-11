@@ -61,15 +61,15 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned in this topic is how to use the system.out.printLn, and how to start my program by learning some basic Java coding from our lecture notes:** 
 - **What was hard for me was making mis-clicks that caused errors in my program, and sometimes missing a semicolon or using the wrong bracket. What helped was quickly scanning my code to spot and fix those errors, which helps me learn from my mistakes and catch them faster next time:** (name the exact activity)
-- **My best program here:** [User Input](https://github.com/tbalbuena-rgb/foop-portfolio/tree/main/01-Java%20Basics/User%20Input)
+- **My best program here:** [Link to the file](https://github.com/tbalbuena-rgb/foop-portfolio/tree/main/01-Java%20Basics/User%20Input)
 
 ### Topic 2: Control Structures
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **What I learned in this topic is how to do the scaffold expression, and understanding about if-else, if else if, and the switch helps me understand making decision and control the flow of the program:** ...
+- **What was hard for me is that I forgot some variables to declare and I keep making errors on my for loop. What helped for me is that I recheck the instructions to figure out what variables do I miss, and I make sure that the body of the loop in a curly bracket:** (name the exact activity)
+- **My best program here:** [link to the file](https://github.com/tbalbuena-rgb/foop-portfolio/tree/main/02-Control-Structures/Library%20Fine%20Checker)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
+- **What I learned in this topic:** ...
 - **What was hard, and what helped:** (name the exact activity)
 - **My best program here:** [link to the file](03-Methods-and-Arrays)
 
