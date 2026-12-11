@@ -90,7 +90,5 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Did Pre-CS help me choose my college course?
 For me I would say yes, Pre-CS help me choose my college course because I want to explore and learn more about programming or any computer related lessons, the moment I learn about Database and program logic and FOOP I get to learn each of the lessons despite how complex it is.
 
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
-
 ### My advice to an incoming Grade 11 Pre-CS learner
 My advice for an incoming Grade 11 Pre-CS learner is that if you have a hard time making your program or figuring out what code to write, read the instructions carefully and review or study the lessons and learn when to use each concept so you get it right.
